@@ -113,7 +113,7 @@ if __name__ == "__main__":
     else:
         raise TypeError
 
-    checkpoint = torch.load(checkpoint_path)
+    checkpoint = torch.load(checkpoint_path,map_location='cuda:0',weights_only=False)
     if 'optimizer_state_dict' in checkpoint:
         rodnet.load_state_dict(checkpoint['model_state_dict'])
     else:

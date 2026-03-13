@@ -58,8 +58,8 @@ confmap_cfg = dict(
 )
 
 train_cfg = dict(
-    n_epoch=50,
-    batch_size=4,
+    n_epoch=20,
+    batch_size=8,
     lr=0.00001,
     lr_step=5,  # lr will decrease 10 times after lr_step epoches
     win_size=16,

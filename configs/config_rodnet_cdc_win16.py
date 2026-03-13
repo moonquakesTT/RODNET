@@ -1,8 +1,8 @@
 dataset_cfg = dict(
     dataset_name='ROD2021',
-    base_root="/mnt/disk1/CRUW/ROD2021",
-    data_root="/mnt/disk1/CRUW/ROD2021/sequences",
-    anno_root="/mnt/disk1/CRUW/ROD2021/annotations",
+    base_root="/home/zhouhaoyi/zhy/RODNet/data",
+    data_root="/home/zhouhaoyi/zhy/RODNet/data/sequences",
+    anno_root="/home/zhouhaoyi/zhy/RODNet/data/annotations",
     anno_ext='.txt',
     train=dict(
         subdir='train',
@@ -55,8 +55,8 @@ confmap_cfg = dict(
 )
 
 train_cfg = dict(
-    n_epoch=100,
-    batch_size=4,
+    n_epoch=10,
+    batch_size=16,
     lr=0.00001,
     lr_step=5,  # lr will decrease 10 times after lr_step epoches
     win_size=16,
