@@ -6,9 +6,9 @@ from .modules.mnet import MNet
 
 try:
     from ..ops.dcn import DeformConvPack3D
-except:
-    print("Warning: DCN modules are not correctly imported!")
-
+except Exception as e:
+    print(f"DCN 导入失败的真实原因是: {e}")
+    raise e  # 强行抛出真实异常
 
 class RODNetHGwIDCN(nn.Module):
     def __init__(self, in_channels, n_class, stacked_num=1, mnet_cfg=None, dcn=True):

@@ -50,7 +50,7 @@ confmap_cfg = dict(
     },
     confmap_length={
         'pedestrian': 1,
-        'cyclist': 2,
+        'cyclist': 2,                
         'car': 3,
         # 'van': 4,
         # 'truck': 5,
@@ -58,7 +58,7 @@ confmap_cfg = dict(
 )
 
 train_cfg = dict(
-    n_epoch=100,
+    n_epoch=5,
     batch_size=2,
     lr=0.00001,
     lr_step=5,  # lr will decrease 10 times after lr_step epoches

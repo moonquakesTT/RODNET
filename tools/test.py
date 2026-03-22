@@ -230,7 +230,10 @@ if __name__ == "__main__":
                 res_final_0 = res_final
                 if image_paths is not None:
                     img_path = image_paths[i]
-                    radar_input = chirp_amp(data.numpy()[0, :, i, :, :], radar_configs['data_type'])
+                    if len(data.shape) == 6:
+                        radar_input = chirp_amp(data.numpy()[0, :, i, 0, :, :], radar_configs['data_type'])
+                    else:
+                        radar_input = chirp_amp(data.numpy()[0, :, i, :, :], radar_configs['data_type'])
                     fig_name = os.path.join(test_res_dir, seq_name, 'rod_viz', '%010d.jpg' % (cur_frame_id))
                     if confmap_gt is not None:
                         confmap_gt_0 = confmap_gt[0, :, i, :, :]
@@ -252,7 +255,12 @@ if __name__ == "__main__":
                     res_final_0 = res_final
                     if image_paths is not None:
                         img_path = image_paths[offset]
-                        radar_input = chirp_amp(data.numpy()[0, :, offset, :, :], radar_configs['data_type'])
+                        # 同样添加维度判断
+                        if len(data.shape) == 6:
+                            radar_input = chirp_amp(data.numpy()[0, :,offset, 0, :, :], radar_configs['data_type'])
+                        else:
+                            radar_input = chirp_amp(data.numpy()[0, :, offset, :, :], radar_configs['data_type'])
+                            
                         fig_name = os.path.join(test_res_dir, seq_name, 'rod_viz', '%010d.jpg' % (cur_frame_id))
                         if confmap_gt is not None:
                             confmap_gt_0 = confmap_gt[0, :, offset, :, :]

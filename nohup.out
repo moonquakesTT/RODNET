@@ -1,0 +1,771 @@
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:07,  4.61it/s]  6%|▌         | 2/36 [00:00<00:08,  4.06it/s]  8%|▊         | 3/36 [00:00<00:07,  4.43it/s] 11%|█         | 4/36 [00:00<00:06,  4.63it/s] 14%|█▍        | 5/36 [00:01<00:06,  4.76it/s] 17%|█▋        | 6/36 [00:01<00:06,  4.40it/s] 19%|█▉        | 7/36 [00:01<00:07,  4.11it/s] 22%|██▏       | 8/36 [00:01<00:07,  3.69it/s] 25%|██▌       | 9/36 [00:02<00:06,  3.96it/s] 28%|██▊       | 10/36 [00:02<00:06,  4.07it/s] 31%|███       | 11/36 [00:02<00:06,  3.94it/s] 33%|███▎      | 12/36 [00:02<00:06,  3.72it/s] 36%|███▌      | 13/36 [00:03<00:06,  3.31it/s] 39%|███▉      | 14/36 [00:03<00:06,  3.40it/s] 42%|████▏     | 15/36 [00:03<00:06,  3.34it/s] 44%|████▍     | 16/36 [00:04<00:06,  2.95it/s] 47%|████▋     | 17/36 [00:04<00:06,  2.89it/s] 50%|█████     | 18/36 [00:05<00:06,  2.89it/s] 53%|█████▎    | 19/36 [00:05<00:07,  2.38it/s] 56%|█████▌    | 20/36 [00:06<00:07,  2.22it/s] 58%|█████▊    | 21/36 [00:06<00:06,  2.17it/s] 61%|██████    | 22/36 [00:07<00:06,  2.16it/s] 64%|██████▍   | 23/36 [00:07<00:05,  2.31it/s] 67%|██████▋   | 24/36 [00:07<00:05,  2.24it/s] 69%|██████▉   | 25/36 [00:08<00:06,  1.82it/s] 72%|███████▏  | 26/36 [00:09<00:05,  1.80it/s] 75%|███████▌  | 27/36 [00:09<00:04,  1.93it/s] 78%|███████▊  | 28/36 [00:10<00:04,  1.68it/s] 81%|████████  | 29/36 [00:11<00:04,  1.61it/s] 83%|████████▎ | 30/36 [00:11<00:03,  1.64it/s] 86%|████████▌ | 31/36 [00:12<00:03,  1.62it/s] 89%|████████▉ | 32/36 [00:13<00:03,  1.24it/s] 92%|█████████▏| 33/36 [00:14<00:02,  1.06it/s] 94%|█████████▍| 34/36 [00:16<00:02,  1.00s/it] 97%|█████████▋| 35/36 [00:17<00:01,  1.14s/it]100%|██████████| 36/36 [00:18<00:00,  1.03it/s]100%|██████████| 36/36 [00:18<00:00,  1.98it/s]
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:07,  4.49it/s]  6%|▌         | 2/36 [00:00<00:09,  3.71it/s]  8%|▊         | 3/36 [00:00<00:08,  4.08it/s] 11%|█         | 4/36 [00:00<00:07,  4.07it/s] 14%|█▍        | 5/36 [00:01<00:07,  4.00it/s] 17%|█▋        | 6/36 [00:01<00:07,  3.82it/s] 19%|█▉        | 7/36 [00:01<00:08,  3.41it/s] 22%|██▏       | 8/36 [00:02<00:09,  2.88it/s] 25%|██▌       | 9/36 [00:02<00:08,  3.12it/s] 28%|██▊       | 10/36 [00:02<00:08,  3.24it/s] 31%|███       | 11/36 [00:03<00:07,  3.54it/s] 33%|███▎      | 12/36 [00:03<00:06,  3.62it/s] 36%|███▌      | 13/36 [00:03<00:07,  3.26it/s] 39%|███▉      | 14/36 [00:04<00:06,  3.33it/s] 42%|████▏     | 15/36 [00:04<00:06,  3.39it/s] 44%|████▍     | 16/36 [00:05<00:08,  2.34it/s] 47%|████▋     | 17/36 [00:05<00:07,  2.43it/s] 50%|█████     | 18/36 [00:05<00:07,  2.52it/s] 53%|█████▎    | 19/36 [00:06<00:07,  2.18it/s] 56%|█████▌    | 20/36 [00:06<00:06,  2.40it/s] 58%|█████▊    | 21/36 [00:07<00:05,  2.59it/s] 61%|██████    | 22/36 [00:07<00:05,  2.47it/s] 64%|██████▍   | 23/36 [00:07<00:05,  2.54it/s] 67%|██████▋   | 24/36 [00:08<00:04,  2.49it/s] 69%|██████▉   | 25/36 [00:08<00:04,  2.75it/s] 72%|███████▏  | 26/36 [00:08<00:03,  2.81it/s] 75%|███████▌  | 27/36 [00:09<00:03,  2.79it/s] 78%|███████▊  | 28/36 [00:09<00:03,  2.30it/s] 81%|████████  | 29/36 [00:10<00:02,  2.41it/s] 83%|████████▎ | 30/36 [00:10<00:02,  2.65it/s] 86%|████████▌ | 31/36 [00:10<00:01,  2.82it/s] 89%|████████▉ | 32/36 [00:11<00:01,  2.37it/s] 92%|█████████▏| 33/36 [00:11<00:01,  2.19it/s] 94%|█████████▍| 34/36 [00:12<00:01,  1.68it/s] 97%|█████████▋| 35/36 [00:13<00:00,  1.38it/s]100%|██████████| 36/36 [00:14<00:00,  1.29it/s]100%|██████████| 36/36 [00:14<00:00,  2.44it/s]
+Building model ... ({'type': 'HGwIv2', 'name': 'rodnet-hg1wiv2-win16-mnet', 'max_dets': 20, 'peak_thres': 0.3, 'ols_thres': 0.3, 'stacked_num': 1, 'mnet_cfg': (4, 32), 'dcn': False})
+Traceback (most recent call last):
+  File "/home/zhouhaoyi/zhy/RODNet/tools/train.py", line 170, in <module>
+    dcn=config_dict['model_cfg']['dcn']).cuda()
+                                         ^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1065, in cuda
+    return self._apply(lambda t: t.cuda(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 942, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1065, in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+                                 ^^^^^^^^^^^^^^
+RuntimeError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:30,  1.16it/s]  6%|▌         | 2/36 [00:01<00:25,  1.36it/s]  8%|▊         | 3/36 [00:01<00:16,  2.00it/s] 11%|█         | 4/36 [00:01<00:12,  2.56it/s] 14%|█▍        | 5/36 [00:02<00:10,  3.04it/s] 17%|█▋        | 6/36 [00:02<00:08,  3.39it/s] 19%|█▉        | 7/36 [00:02<00:07,  3.66it/s] 22%|██▏       | 8/36 [00:02<00:07,  3.55it/s] 25%|██▌       | 9/36 [00:03<00:07,  3.79it/s] 28%|██▊       | 10/36 [00:03<00:06,  3.96it/s] 31%|███       | 11/36 [00:03<00:05,  4.30it/s] 33%|███▎      | 12/36 [00:03<00:05,  4.38it/s] 36%|███▌      | 13/36 [00:04<00:05,  4.02it/s] 39%|███▉      | 14/36 [00:04<00:05,  4.22it/s] 42%|████▏     | 15/36 [00:04<00:05,  4.19it/s] 44%|████▍     | 16/36 [00:04<00:04,  4.24it/s] 47%|████▋     | 17/36 [00:05<00:05,  3.59it/s] 50%|█████     | 18/36 [00:05<00:05,  3.31it/s] 53%|█████▎    | 19/36 [00:05<00:06,  2.83it/s] 56%|█████▌    | 20/36 [00:06<00:06,  2.57it/s] 58%|█████▊    | 21/36 [00:06<00:05,  2.51it/s] 61%|██████    | 22/36 [00:07<00:05,  2.59it/s] 64%|██████▍   | 23/36 [00:07<00:04,  2.66it/s] 67%|██████▋   | 24/36 [00:07<00:04,  2.64it/s] 69%|██████▉   | 25/36 [00:08<00:04,  2.43it/s] 72%|███████▏  | 26/36 [00:08<00:03,  2.53it/s] 75%|███████▌  | 27/36 [00:09<00:03,  2.60it/s] 78%|███████▊  | 28/36 [00:09<00:03,  2.33it/s] 81%|████████  | 29/36 [00:10<00:02,  2.47it/s] 83%|████████▎ | 30/36 [00:10<00:02,  2.57it/s] 86%|████████▌ | 31/36 [00:10<00:01,  2.65it/s] 89%|████████▉ | 32/36 [00:11<00:01,  2.01it/s] 92%|█████████▏| 33/36 [00:12<00:01,  1.73it/s] 94%|█████████▍| 34/36 [00:12<00:01,  1.69it/s] 97%|█████████▋| 35/36 [00:13<00:00,  1.53it/s]100%|██████████| 36/36 [00:14<00:00,  1.45it/s]100%|██████████| 36/36 [00:14<00:00,  2.48it/s]
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:30,  1.16it/s]  6%|▌         | 2/36 [00:01<00:30,  1.12it/s]  8%|▊         | 3/36 [00:02<00:29,  1.13it/s] 11%|█         | 4/36 [00:03<00:27,  1.15it/s] 14%|█▍        | 5/36 [00:04<00:26,  1.16it/s] 17%|█▋        | 6/36 [00:05<00:25,  1.16it/s] 19%|█▉        | 7/36 [00:06<00:24,  1.16it/s] 22%|██▏       | 8/36 [00:06<00:24,  1.13it/s] 25%|██▌       | 9/36 [00:07<00:23,  1.14it/s] 28%|██▊       | 10/36 [00:08<00:22,  1.15it/s] 31%|███       | 11/36 [00:09<00:21,  1.16it/s] 33%|███▎      | 12/36 [00:10<00:20,  1.16it/s] 36%|███▌      | 13/36 [00:11<00:20,  1.12it/s] 39%|███▉      | 14/36 [00:12<00:19,  1.14it/s] 42%|████▏     | 15/36 [00:13<00:18,  1.14it/s] 44%|████▍     | 16/36 [00:13<00:17,  1.15it/s] 47%|████▋     | 17/36 [00:14<00:16,  1.14it/s] 50%|█████     | 18/36 [00:15<00:15,  1.15it/s] 53%|█████▎    | 19/36 [00:16<00:15,  1.08it/s] 56%|█████▌    | 20/36 [00:18<00:17,  1.12s/it] 58%|█████▊    | 21/36 [00:20<00:19,  1.30s/it] 61%|██████    | 22/36 [00:20<00:16,  1.18s/it] 64%|██████▍   | 23/36 [00:21<00:14,  1.09s/it] 67%|██████▋   | 24/36 [00:22<00:12,  1.02s/it] 69%|██████▉   | 25/36 [00:23<00:10,  1.02it/s] 72%|███████▏  | 26/36 [00:24<00:09,  1.06it/s] 75%|███████▌  | 27/36 [00:25<00:08,  1.08it/s] 78%|███████▊  | 28/36 [00:26<00:07,  1.04it/s] 81%|████████  | 29/36 [00:27<00:06,  1.07it/s] 83%|████████▎ | 30/36 [00:28<00:05,  1.10it/s] 86%|████████▌ | 31/36 [00:28<00:04,  1.12it/s] 89%|████████▉ | 32/36 [00:30<00:04,  1.12s/it] 92%|█████████▏| 33/36 [00:32<00:03,  1.29s/it] 94%|█████████▍| 34/36 [00:33<00:02,  1.40s/it] 97%|█████████▋| 35/36 [00:35<00:01,  1.53s/it]100%|██████████| 36/36 [00:37<00:00,  1.57s/it]100%|██████████| 36/36 [00:37<00:00,  1.04s/it]
+Building model ... ({'type': 'HGwIv2', 'name': 'rodnet-hg1wiv2-win16-mnet', 'max_dets': 20, 'peak_thres': 0.3, 'ols_thres': 0.3, 'stacked_num': 1, 'mnet_cfg': (4, 32), 'dcn': False})
+Traceback (most recent call last):
+  File "/home/zhouhaoyi/zhy/RODNet/tools/train.py", line 170, in <module>
+    dcn=config_dict['model_cfg']['dcn']).cuda()
+                                         ^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1065, in cuda
+    return self._apply(lambda t: t.cuda(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 942, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1065, in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+                                 ^^^^^^^^^^^^^^
+RuntimeError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:29,  1.17it/s]  6%|▌         | 2/36 [00:01<00:30,  1.10it/s]  8%|▊         | 3/36 [00:02<00:29,  1.14it/s] 11%|█         | 4/36 [00:03<00:27,  1.15it/s] 14%|█▍        | 5/36 [00:04<00:26,  1.16it/s] 17%|█▋        | 6/36 [00:05<00:25,  1.17it/s] 19%|█▉        | 7/36 [00:06<00:24,  1.17it/s] 22%|██▏       | 8/36 [00:07<00:24,  1.13it/s] 25%|██▌       | 9/36 [00:07<00:23,  1.14it/s] 28%|██▊       | 10/36 [00:08<00:22,  1.15it/s] 31%|███       | 11/36 [00:09<00:21,  1.16it/s] 33%|███▎      | 12/36 [00:10<00:20,  1.16it/s] 36%|███▌      | 13/36 [00:11<00:18,  1.22it/s] 39%|███▉      | 14/36 [00:11<00:18,  1.22it/s] 42%|████▏     | 15/36 [00:12<00:15,  1.32it/s] 44%|████▍     | 16/36 [00:12<00:12,  1.55it/s] 47%|████▋     | 17/36 [00:13<00:12,  1.47it/s] 50%|█████     | 18/36 [00:14<00:12,  1.46it/s] 53%|█████▎    | 19/36 [00:15<00:13,  1.29it/s] 56%|█████▌    | 20/36 [00:15<00:11,  1.39it/s] 58%|█████▊    | 21/36 [00:16<00:09,  1.53it/s] 61%|██████    | 22/36 [00:17<00:08,  1.59it/s] 64%|██████▍   | 23/36 [00:17<00:07,  1.81it/s] 67%|██████▋   | 24/36 [00:17<00:05,  2.08it/s] 69%|██████▉   | 25/36 [00:17<00:04,  2.46it/s] 72%|███████▏  | 26/36 [00:18<00:03,  2.81it/s] 75%|███████▌  | 27/36 [00:18<00:02,  3.12it/s] 78%|███████▊  | 28/36 [00:18<00:02,  2.88it/s] 81%|████████  | 29/36 [00:19<00:02,  3.16it/s] 83%|████████▎ | 30/36 [00:19<00:01,  3.38it/s] 86%|████████▌ | 31/36 [00:19<00:01,  3.55it/s] 89%|████████▉ | 32/36 [00:20<00:01,  2.95it/s] 92%|█████████▏| 33/36 [00:20<00:01,  2.72it/s] 94%|█████████▍| 34/36 [00:20<00:00,  2.58it/s] 97%|█████████▋| 35/36 [00:21<00:00,  2.10it/s]100%|██████████| 36/36 [00:22<00:00,  2.12it/s]100%|██████████| 36/36 [00:22<00:00,  1.63it/s]
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:29,  1.17it/s]  6%|▌         | 2/36 [00:01<00:30,  1.12it/s]  8%|▊         | 3/36 [00:02<00:32,  1.02it/s] 11%|█         | 4/36 [00:03<00:33,  1.04s/it] 14%|█▍        | 5/36 [00:04<00:30,  1.01it/s] 17%|█▋        | 6/36 [00:05<00:29,  1.02it/s] 19%|█▉        | 7/36 [00:06<00:27,  1.04it/s] 22%|██▏       | 8/36 [00:07<00:27,  1.02it/s] 25%|██▌       | 9/36 [00:08<00:25,  1.04it/s] 28%|██▊       | 10/36 [00:09<00:26,  1.03s/it] 31%|███       | 11/36 [00:11<00:26,  1.07s/it] 33%|███▎      | 12/36 [00:12<00:25,  1.07s/it] 36%|███▌      | 13/36 [00:13<00:23,  1.04s/it] 39%|███▉      | 14/36 [00:13<00:21,  1.01it/s] 42%|████▏     | 15/36 [00:14<00:20,  1.05it/s] 44%|████▍     | 16/36 [00:15<00:18,  1.08it/s] 47%|████▋     | 17/36 [00:16<00:17,  1.09it/s] 50%|█████     | 18/36 [00:17<00:16,  1.11it/s] 53%|█████▎    | 19/36 [00:18<00:15,  1.07it/s] 56%|█████▌    | 20/36 [00:19<00:14,  1.10it/s] 58%|█████▊    | 21/36 [00:20<00:13,  1.12it/s] 61%|██████    | 22/36 [00:21<00:12,  1.13it/s] 64%|██████▍   | 23/36 [00:22<00:12,  1.07it/s] 67%|██████▋   | 24/36 [00:23<00:12,  1.04s/it] 69%|██████▉   | 25/36 [00:24<00:11,  1.07s/it] 72%|███████▏  | 26/36 [00:25<00:10,  1.05s/it] 75%|███████▌  | 27/36 [00:26<00:09,  1.05s/it] 78%|███████▊  | 28/36 [00:27<00:07,  1.00it/s] 81%|████████  | 29/36 [00:28<00:06,  1.04it/s] 83%|████████▎ | 30/36 [00:29<00:05,  1.06it/s] 86%|████████▌ | 31/36 [00:30<00:04,  1.08it/s] 89%|████████▉ | 32/36 [00:31<00:04,  1.16s/it] 92%|█████████▏| 33/36 [00:33<00:03,  1.33s/it] 94%|█████████▍| 34/36 [00:35<00:02,  1.42s/it] 97%|█████████▋| 35/36 [00:37<00:01,  1.55s/it]100%|██████████| 36/36 [00:38<00:00,  1.59s/it]100%|██████████| 36/36 [00:38<00:00,  1.08s/it]
+Building model ... ({'type': 'HGwIv2', 'name': 'rodnet-hg1wiv2-win16-mnet', 'max_dets': 20, 'peak_thres': 0.3, 'ols_thres': 0.3, 'stacked_num': 1, 'mnet_cfg': (4, 32), 'dcn': False})
+Traceback (most recent call last):
+  File "/home/zhouhaoyi/zhy/RODNet/tools/train.py", line 170, in <module>
+    dcn=config_dict['model_cfg']['dcn']).cuda()
+                                         ^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1065, in cuda
+    return self._apply(lambda t: t.cuda(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 942, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/home/zhouhaoyi/conda/envs/dp/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1065, in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+                                 ^^^^^^^^^^^^^^
+RuntimeError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Building model ... ({'type': 'HGwIv2', 'name': 'rodnet-hg1wiv2-win16-mnet', 'max_dets': 20, 'peak_thres': 0.3, 'ols_thres': 0.3, 'stacked_num': 1, 'mnet_cfg': (4, 32), 'dcn': False})
+Model name: rodnet-hg1wiv2-win16-mnet-20260317-092522
+Number of sequences to train: 36
+Training dataset length: 8972
+Batch size: 8
+Number of iterations in each epoch: 1121
+epoch  1, iter    1: loss: 0.7047 (0.7047) | load time: 0.32 | back time: 5.40
+epoch  1, iter  101: loss: 0.0192 (0.0891) | load time: 0.30 | back time: 1.40
+epoch  1, iter  201: loss: 0.0189 (0.0593) | load time: 0.24 | back time: 1.41
+epoch  1, iter  301: loss: 0.0210 (0.0492) | load time: 0.20 | back time: 1.40
+epoch  1, iter  401: loss: 0.0190 (0.0436) | load time: 0.21 | back time: 1.41
+epoch  1, iter  501: loss: 0.0198 (0.0404) | load time: 0.15 | back time: 1.40
+epoch  1, iter  601: loss: 0.0180 (0.0379) | load time: 0.14 | back time: 1.41
+epoch  1, iter  701: loss: 0.0116 (0.0359) | load time: 0.23 | back time: 1.41
+epoch  1, iter  801: loss: 0.0299 (0.0346) | load time: 0.21 | back time: 1.40
+epoch  1, iter  901: loss: 0.0179 (0.0333) | load time: 0.17 | back time: 1.41
+epoch  1, iter 1001: loss: 0.0175 (0.0322) | load time: 0.22 | back time: 1.42
+epoch  1, iter 1101: loss: 0.0173 (0.0311) | load time: 0.16 | back time: 1.40
+saving current epoch model ...
+epoch  2, iter    1: loss: 0.0159 (0.0309) | load time: 0.16 | back time: 1.41
+epoch  2, iter  101: loss: 0.0188 (0.0300) | load time: 0.15 | back time: 1.41
+epoch  2, iter  201: loss: 0.0176 (0.0292) | load time: 0.12 | back time: 1.41
+epoch  2, iter  301: loss: 0.0148 (0.0285) | load time: 0.12 | back time: 1.41
+epoch  2, iter  401: loss: 0.0134 (0.0278) | load time: 0.09 | back time: 1.41
+epoch  2, iter  501: loss: 0.0129 (0.0272) | load time: 0.14 | back time: 1.40
+epoch  2, iter  601: loss: 0.0182 (0.0266) | load time: 0.08 | back time: 1.40
+epoch  2, iter  701: loss: 0.0124 (0.0261) | load time: 0.09 | back time: 1.41
+epoch  2, iter  801: loss: 0.0130 (0.0256) | load time: 0.07 | back time: 1.41
+epoch  2, iter  901: loss: 0.0284 (0.0252) | load time: 0.07 | back time: 1.40
+epoch  2, iter 1001: loss: 0.0133 (0.0247) | load time: 0.07 | back time: 1.40
+epoch  2, iter 1101: loss: 0.0156 (0.0244) | load time: 0.08 | back time: 1.41
+saving current epoch model ...
+epoch  3, iter    1: loss: 0.0301 (0.0243) | load time: 0.07 | back time: 1.40
+epoch  3, iter  101: loss: 0.0123 (0.0239) | load time: 0.07 | back time: 1.40
+epoch  3, iter  201: loss: 0.0086 (0.0235) | load time: 0.07 | back time: 1.40
+epoch  3, iter  301: loss: 0.0059 (0.0232) | load time: 0.08 | back time: 1.41
+epoch  3, iter  401: loss: 0.0077 (0.0230) | load time: 0.08 | back time: 1.41
+epoch  3, iter  501: loss: 0.0155 (0.0227) | load time: 0.07 | back time: 1.41
+epoch  3, iter  601: loss: 0.0173 (0.0224) | load time: 0.08 | back time: 1.41
+epoch  3, iter  701: loss: 0.0176 (0.0222) | load time: 0.09 | back time: 1.42
+epoch  3, iter  801: loss: 0.0233 (0.0220) | load time: 0.09 | back time: 1.40
+epoch  3, iter  901: loss: 0.0124 (0.0217) | load time: 0.09 | back time: 1.40
+epoch  3, iter 1001: loss: 0.0294 (0.0215) | load time: 0.08 | back time: 1.41
+epoch  3, iter 1101: loss: 0.0087 (0.0213) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+epoch  4, iter    1: loss: 0.0122 (0.0213) | load time: 0.08 | back time: 1.39
+epoch  4, iter  101: loss: 0.0169 (0.0211) | load time: 0.08 | back time: 1.40
+epoch  4, iter  201: loss: 0.0168 (0.0209) | load time: 0.08 | back time: 1.42
+epoch  4, iter  301: loss: 0.0119 (0.0207) | load time: 0.08 | back time: 1.41
+epoch  4, iter  401: loss: 0.0203 (0.0206) | load time: 0.08 | back time: 1.41
+epoch  4, iter  501: loss: 0.0151 (0.0204) | load time: 2.04 | back time: 1.41
+epoch  4, iter  601: loss: 0.0136 (0.0202) | load time: 0.11 | back time: 1.41
+epoch  4, iter  701: loss: 0.0197 (0.0201) | load time: 0.15 | back time: 1.40
+epoch  4, iter  801: loss: 0.0117 (0.0200) | load time: 0.11 | back time: 1.40
+epoch  4, iter  901: loss: 0.0274 (0.0198) | load time: 0.09 | back time: 1.40
+epoch  4, iter 1001: loss: 0.0201 (0.0197) | load time: 0.13 | back time: 1.42
+epoch  4, iter 1101: loss: 0.0131 (0.0196) | load time: 0.12 | back time: 1.41
+saving current epoch model ...
+epoch  5, iter    1: loss: 0.0186 (0.0196) | load time: 0.11 | back time: 1.41
+epoch  5, iter  101: loss: 0.0251 (0.0195) | load time: 0.09 | back time: 1.42
+epoch  5, iter  201: loss: 0.0196 (0.0193) | load time: 0.09 | back time: 1.41
+epoch  5, iter  301: loss: 0.0154 (0.0193) | load time: 0.08 | back time: 1.41
+epoch  5, iter  401: loss: 0.0155 (0.0191) | load time: 0.08 | back time: 1.40
+epoch  5, iter  501: loss: 0.0072 (0.0190) | load time: 0.07 | back time: 1.40
+epoch  5, iter  601: loss: 0.0105 (0.0189) | load time: 0.08 | back time: 1.41
+epoch  5, iter  701: loss: 0.0114 (0.0188) | load time: 0.08 | back time: 1.40
+epoch  5, iter  801: loss: 0.0185 (0.0187) | load time: 0.08 | back time: 1.41
+epoch  5, iter  901: loss: 0.0145 (0.0186) | load time: 0.08 | back time: 1.41
+epoch  5, iter 1001: loss: 0.0215 (0.0186) | load time: 0.07 | back time: 1.41
+epoch  5, iter 1101: loss: 0.0094 (0.0185) | load time: 0.07 | back time: 1.40
+saving current epoch model ...
+epoch  6, iter    1: loss: 0.0087 (0.0184) | load time: 0.07 | back time: 1.40
+epoch  6, iter  101: loss: 0.0229 (0.0184) | load time: 0.09 | back time: 1.40
+epoch  6, iter  201: loss: 0.0053 (0.0183) | load time: 0.15 | back time: 1.40
+epoch  6, iter  301: loss: 0.0108 (0.0182) | load time: 0.17 | back time: 1.40
+epoch  6, iter  401: loss: 0.0162 (0.0181) | load time: 0.11 | back time: 1.40
+epoch  6, iter  501: loss: 0.0173 (0.0180) | load time: 0.10 | back time: 1.40
+epoch  6, iter  601: loss: 0.0127 (0.0179) | load time: 0.09 | back time: 1.41
+epoch  6, iter  701: loss: 0.0188 (0.0179) | load time: 0.09 | back time: 1.40
+epoch  6, iter  801: loss: 0.0243 (0.0178) | load time: 0.09 | back time: 1.40
+epoch  6, iter  901: loss: 0.0091 (0.0177) | load time: 0.08 | back time: 1.40
+epoch  6, iter 1001: loss: 0.0129 (0.0177) | load time: 0.09 | back time: 1.41
+epoch  6, iter 1101: loss: 0.0053 (0.0176) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+epoch  7, iter    1: loss: 0.0067 (0.0176) | load time: 0.07 | back time: 1.41
+epoch  7, iter  101: loss: 0.0159 (0.0175) | load time: 0.08 | back time: 1.41
+epoch  7, iter  201: loss: 0.0069 (0.0175) | load time: 0.09 | back time: 1.41
+epoch  7, iter  301: loss: 0.0098 (0.0174) | load time: 0.09 | back time: 1.41
+epoch  7, iter  401: loss: 0.0082 (0.0173) | load time: 0.08 | back time: 1.41
+epoch  7, iter  501: loss: 0.0150 (0.0173) | load time: 0.08 | back time: 1.41
+epoch  7, iter  601: loss: 0.0069 (0.0172) | load time: 0.09 | back time: 1.41
+epoch  7, iter  701: loss: 0.0152 (0.0172) | load time: 0.09 | back time: 1.39
+epoch  7, iter  801: loss: 0.0128 (0.0171) | load time: 0.08 | back time: 1.40
+epoch  7, iter  901: loss: 0.0106 (0.0171) | load time: 0.08 | back time: 1.41
+epoch  7, iter 1001: loss: 0.0174 (0.0170) | load time: 0.08 | back time: 1.41
+epoch  7, iter 1101: loss: 0.0132 (0.0170) | load time: 0.15 | back time: 1.41
+saving current epoch model ...
+epoch  8, iter    1: loss: 0.0088 (0.0170) | load time: 0.15 | back time: 1.40
+epoch  8, iter  101: loss: 0.0131 (0.0169) | load time: 0.10 | back time: 1.41
+epoch  8, iter  201: loss: 0.0161 (0.0169) | load time: 0.11 | back time: 1.41
+epoch  8, iter  301: loss: 0.0082 (0.0168) | load time: 0.10 | back time: 1.41
+epoch  8, iter  401: loss: 0.0085 (0.0168) | load time: 0.10 | back time: 1.41
+epoch  8, iter  501: loss: 0.0058 (0.0167) | load time: 0.09 | back time: 1.41
+epoch  8, iter  601: loss: 0.0072 (0.0167) | load time: 0.08 | back time: 1.41
+epoch  8, iter  701: loss: 0.0178 (0.0166) | load time: 0.07 | back time: 1.42
+epoch  8, iter  801: loss: 0.0074 (0.0166) | load time: 0.08 | back time: 1.42
+epoch  8, iter  901: loss: 0.0300 (0.0165) | load time: 0.08 | back time: 1.42
+epoch  8, iter 1001: loss: 0.0116 (0.0165) | load time: 0.09 | back time: 1.41
+epoch  8, iter 1101: loss: 0.0131 (0.0165) | load time: 0.09 | back time: 1.41
+saving current epoch model ...
+epoch  9, iter    1: loss: 0.0140 (0.0165) | load time: 0.08 | back time: 1.41
+epoch  9, iter  101: loss: 0.0099 (0.0164) | load time: 0.10 | back time: 1.41
+epoch  9, iter  201: loss: 0.0169 (0.0164) | load time: 0.07 | back time: 1.41
+epoch  9, iter  301: loss: 0.0128 (0.0164) | load time: 0.07 | back time: 1.41
+epoch  9, iter  401: loss: 0.0166 (0.0163) | load time: 0.08 | back time: 1.41
+epoch  9, iter  501: loss: 0.0059 (0.0163) | load time: 0.08 | back time: 1.41
+epoch  9, iter  601: loss: 0.0171 (0.0163) | load time: 0.07 | back time: 1.40
+epoch  9, iter  701: loss: 0.0081 (0.0162) | load time: 0.08 | back time: 1.41
+epoch  9, iter  801: loss: 0.0086 (0.0162) | load time: 0.23 | back time: 1.41
+epoch  9, iter  901: loss: 0.0093 (0.0161) | load time: 0.08 | back time: 1.40
+epoch  9, iter 1001: loss: 0.0074 (0.0161) | load time: 0.18 | back time: 1.40
+epoch  9, iter 1101: loss: 0.0109 (0.0161) | load time: 0.07 | back time: 1.40
+saving current epoch model ...
+epoch 10, iter    1: loss: 0.0172 (0.0161) | load time: 0.10 | back time: 1.45
+epoch 10, iter  101: loss: 0.0272 (0.0161) | load time: 0.07 | back time: 1.41
+epoch 10, iter  201: loss: 0.0273 (0.0160) | load time: 0.10 | back time: 1.42
+epoch 10, iter  301: loss: 0.0076 (0.0160) | load time: 0.09 | back time: 1.41
+epoch 10, iter  401: loss: 0.0149 (0.0160) | load time: 0.08 | back time: 1.41
+epoch 10, iter  501: loss: 0.0096 (0.0159) | load time: 0.10 | back time: 1.41
+epoch 10, iter  601: loss: 0.0060 (0.0159) | load time: 0.12 | back time: 1.40
+epoch 10, iter  701: loss: 0.0084 (0.0159) | load time: 0.10 | back time: 1.41
+epoch 10, iter  801: loss: 0.0141 (0.0159) | load time: 0.10 | back time: 1.41
+epoch 10, iter  901: loss: 0.0081 (0.0158) | load time: 0.23 | back time: 1.41
+epoch 10, iter 1001: loss: 0.0148 (0.0158) | load time: 0.28 | back time: 1.43
+epoch 10, iter 1101: loss: 0.0156 (0.0158) | load time: 0.29 | back time: 1.41
+saving current epoch model ...
+epoch 11, iter    1: loss: 0.0218 (0.0158) | load time: 0.37 | back time: 1.43
+epoch 11, iter  101: loss: 0.0085 (0.0157) | load time: 1.11 | back time: 1.41
+epoch 11, iter  201: loss: 0.0173 (0.0157) | load time: 0.24 | back time: 1.42
+epoch 11, iter  301: loss: 0.0099 (0.0157) | load time: 0.24 | back time: 1.41
+epoch 11, iter  401: loss: 0.0075 (0.0157) | load time: 0.19 | back time: 1.41
+epoch 11, iter  501: loss: 0.0169 (0.0157) | load time: 0.21 | back time: 1.40
+epoch 11, iter  601: loss: 0.0134 (0.0156) | load time: 0.23 | back time: 1.44
+epoch 11, iter  701: loss: 0.0107 (0.0156) | load time: 0.21 | back time: 1.40
+epoch 11, iter  801: loss: 0.0054 (0.0156) | load time: 0.20 | back time: 1.40
+epoch 11, iter  901: loss: 0.0099 (0.0156) | load time: 0.11 | back time: 1.40
+epoch 11, iter 1001: loss: 0.0075 (0.0155) | load time: 0.09 | back time: 1.40
+epoch 11, iter 1101: loss: 0.0132 (0.0155) | load time: 0.13 | back time: 1.40
+saving current epoch model ...
+epoch 12, iter    1: loss: 0.0099 (0.0155) | load time: 0.16 | back time: 1.42
+epoch 12, iter  101: loss: 0.0134 (0.0155) | load time: 0.19 | back time: 1.40
+epoch 12, iter  201: loss: 0.0123 (0.0155) | load time: 0.12 | back time: 1.41
+epoch 12, iter  301: loss: 0.0174 (0.0155) | load time: 0.16 | back time: 1.40
+epoch 12, iter  401: loss: 0.0082 (0.0154) | load time: 0.08 | back time: 1.40
+epoch 12, iter  501: loss: 0.0083 (0.0154) | load time: 0.11 | back time: 1.41
+epoch 12, iter  601: loss: 0.0204 (0.0154) | load time: 0.10 | back time: 1.39
+epoch 12, iter  701: loss: 0.0102 (0.0154) | load time: 0.09 | back time: 1.40
+epoch 12, iter  801: loss: 0.0188 (0.0154) | load time: 0.08 | back time: 1.40
+epoch 12, iter  901: loss: 0.0165 (0.0153) | load time: 0.08 | back time: 1.41
+epoch 12, iter 1001: loss: 0.0109 (0.0153) | load time: 0.08 | back time: 1.41
+epoch 12, iter 1101: loss: 0.0172 (0.0153) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+epoch 13, iter    1: loss: 0.0167 (0.0153) | load time: 0.07 | back time: 1.42
+epoch 13, iter  101: loss: 0.0124 (0.0153) | load time: 0.11 | back time: 1.42
+epoch 13, iter  201: loss: 0.0049 (0.0153) | load time: 0.08 | back time: 1.41
+epoch 13, iter  301: loss: 0.0082 (0.0152) | load time: 0.09 | back time: 1.41
+epoch 13, iter  401: loss: 0.0269 (0.0152) | load time: 0.07 | back time: 1.41
+epoch 13, iter  501: loss: 0.0057 (0.0152) | load time: 0.08 | back time: 1.41
+epoch 13, iter  601: loss: 0.0112 (0.0152) | load time: 0.08 | back time: 1.40
+epoch 13, iter  701: loss: 0.0099 (0.0152) | load time: 0.08 | back time: 1.41
+epoch 13, iter  801: loss: 0.0157 (0.0151) | load time: 0.07 | back time: 1.40
+epoch 13, iter  901: loss: 0.0198 (0.0151) | load time: 0.07 | back time: 1.41
+epoch 13, iter 1001: loss: 0.0239 (0.0151) | load time: 0.07 | back time: 1.40
+epoch 13, iter 1101: loss: 0.0097 (0.0151) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+epoch 14, iter    1: loss: 0.0102 (0.0151) | load time: 0.09 | back time: 1.41
+epoch 14, iter  101: loss: 0.0099 (0.0151) | load time: 0.10 | back time: 1.41
+epoch 14, iter  201: loss: 0.0214 (0.0151) | load time: 0.09 | back time: 1.41
+epoch 14, iter  301: loss: 0.0122 (0.0151) | load time: 0.11 | back time: 1.41
+epoch 14, iter  401: loss: 0.0088 (0.0150) | load time: 0.09 | back time: 1.41
+epoch 14, iter  501: loss: 0.0153 (0.0150) | load time: 0.10 | back time: 1.41
+epoch 14, iter  601: loss: 0.0163 (0.0150) | load time: 0.08 | back time: 1.41
+epoch 14, iter  701: loss: 0.0193 (0.0150) | load time: 0.08 | back time: 1.41
+epoch 14, iter  801: loss: 0.0091 (0.0150) | load time: 0.08 | back time: 1.42
+epoch 14, iter  901: loss: 0.0102 (0.0150) | load time: 0.08 | back time: 1.41
+epoch 14, iter 1001: loss: 0.0089 (0.0150) | load time: 0.08 | back time: 1.40
+epoch 14, iter 1101: loss: 0.0109 (0.0149) | load time: 0.08 | back time: 1.41
+saving current epoch model ...
+epoch 15, iter    1: loss: 0.0107 (0.0149) | load time: 0.08 | back time: 1.41
+epoch 15, iter  101: loss: 0.0120 (0.0149) | load time: 0.09 | back time: 1.41
+epoch 15, iter  201: loss: 0.0105 (0.0149) | load time: 0.09 | back time: 1.41
+epoch 15, iter  301: loss: 0.0047 (0.0149) | load time: 0.07 | back time: 1.40
+epoch 15, iter  401: loss: 0.0169 (0.0149) | load time: 0.08 | back time: 1.40
+epoch 15, iter  501: loss: 0.0151 (0.0149) | load time: 0.09 | back time: 1.41
+epoch 15, iter  601: loss: 0.0116 (0.0149) | load time: 0.07 | back time: 1.41
+epoch 15, iter  701: loss: 0.0232 (0.0149) | load time: 0.07 | back time: 1.40
+epoch 15, iter  801: loss: 0.0068 (0.0148) | load time: 0.13 | back time: 1.40
+epoch 15, iter  901: loss: 0.0065 (0.0148) | load time: 0.16 | back time: 1.40
+epoch 15, iter 1001: loss: 0.0114 (0.0148) | load time: 0.13 | back time: 1.40
+epoch 15, iter 1101: loss: 0.0129 (0.0148) | load time: 0.16 | back time: 1.39
+saving current epoch model ...
+epoch 16, iter    1: loss: 0.0070 (0.0148) | load time: 0.17 | back time: 1.40
+epoch 16, iter  101: loss: 0.0196 (0.0148) | load time: 0.25 | back time: 1.41
+epoch 16, iter  201: loss: 0.0064 (0.0148) | load time: 0.27 | back time: 1.40
+epoch 16, iter  301: loss: 0.0080 (0.0148) | load time: 0.17 | back time: 1.41
+epoch 16, iter  401: loss: 0.0121 (0.0147) | load time: 0.21 | back time: 1.40
+epoch 16, iter  501: loss: 0.0103 (0.0147) | load time: 0.21 | back time: 1.42
+epoch 16, iter  601: loss: 0.0199 (0.0147) | load time: 0.15 | back time: 1.40
+epoch 16, iter  701: loss: 0.0061 (0.0147) | load time: 0.13 | back time: 1.41
+epoch 16, iter  801: loss: 0.0144 (0.0147) | load time: 0.16 | back time: 1.38
+epoch 16, iter  901: loss: 0.0078 (0.0147) | load time: 0.15 | back time: 1.40
+epoch 16, iter 1001: loss: 0.0124 (0.0147) | load time: 0.14 | back time: 1.39
+epoch 16, iter 1101: loss: 0.0211 (0.0147) | load time: 0.13 | back time: 1.40
+saving current epoch model ...
+epoch 17, iter    1: loss: 0.0085 (0.0147) | load time: 0.15 | back time: 1.39
+epoch 17, iter  101: loss: 0.0133 (0.0147) | load time: 0.13 | back time: 1.40
+epoch 17, iter  201: loss: 0.0229 (0.0147) | load time: 0.14 | back time: 1.40
+epoch 17, iter  301: loss: 0.0116 (0.0147) | load time: 0.14 | back time: 1.40
+epoch 17, iter  401: loss: 0.0097 (0.0146) | load time: 0.14 | back time: 1.40
+epoch 17, iter  501: loss: 0.0211 (0.0146) | load time: 0.13 | back time: 1.40
+epoch 17, iter  601: loss: 0.0155 (0.0146) | load time: 0.11 | back time: 1.40
+epoch 17, iter  701: loss: 0.0154 (0.0146) | load time: 0.08 | back time: 1.40
+epoch 17, iter  801: loss: 0.0132 (0.0146) | load time: 0.08 | back time: 1.40
+epoch 17, iter  901: loss: 0.0110 (0.0146) | load time: 0.09 | back time: 1.41
+epoch 17, iter 1001: loss: 0.0072 (0.0146) | load time: 0.08 | back time: 1.40
+epoch 17, iter 1101: loss: 0.0113 (0.0146) | load time: 0.07 | back time: 1.40
+saving current epoch model ...
+epoch 18, iter    1: loss: 0.0187 (0.0146) | load time: 0.07 | back time: 1.40
+epoch 18, iter  101: loss: 0.0174 (0.0146) | load time: 0.07 | back time: 1.40
+epoch 18, iter  201: loss: 0.0075 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter  301: loss: 0.0096 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter  401: loss: 0.0059 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter  501: loss: 0.0103 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter  601: loss: 0.0075 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter  701: loss: 0.0125 (0.0145) | load time: 0.07 | back time: 1.41
+epoch 18, iter  801: loss: 0.0176 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter  901: loss: 0.0087 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter 1001: loss: 0.0101 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 18, iter 1101: loss: 0.0111 (0.0145) | load time: 0.07 | back time: 1.40
+saving current epoch model ...
+epoch 19, iter    1: loss: 0.0112 (0.0145) | load time: 0.08 | back time: 1.40
+epoch 19, iter  101: loss: 0.0192 (0.0145) | load time: 0.07 | back time: 1.40
+epoch 19, iter  201: loss: 0.0246 (0.0144) | load time: 0.08 | back time: 1.40
+epoch 19, iter  301: loss: 0.0071 (0.0144) | load time: 0.07 | back time: 1.40
+epoch 19, iter  401: loss: 0.0116 (0.0144) | load time: 0.08 | back time: 1.41
+epoch 19, iter  501: loss: 0.0137 (0.0144) | load time: 0.07 | back time: 1.41
+epoch 19, iter  601: loss: 0.0097 (0.0144) | load time: 0.07 | back time: 1.40
+epoch 19, iter  701: loss: 0.0059 (0.0144) | load time: 0.08 | back time: 1.41
+epoch 19, iter  801: loss: 0.0110 (0.0144) | load time: 0.08 | back time: 1.40
+epoch 19, iter  901: loss: 0.0118 (0.0144) | load time: 0.08 | back time: 1.41
+epoch 19, iter 1001: loss: 0.0101 (0.0144) | load time: 0.07 | back time: 1.41
+epoch 19, iter 1101: loss: 0.0050 (0.0144) | load time: 0.08 | back time: 1.41
+saving current epoch model ...
+epoch 20, iter    1: loss: 0.0188 (0.0144) | load time: 0.07 | back time: 1.41
+epoch 20, iter  101: loss: 0.0081 (0.0144) | load time: 0.08 | back time: 1.41
+epoch 20, iter  201: loss: 0.0104 (0.0144) | load time: 0.08 | back time: 1.41
+epoch 20, iter  301: loss: 0.0135 (0.0144) | load time: 0.07 | back time: 1.40
+epoch 20, iter  401: loss: 0.0125 (0.0144) | load time: 0.07 | back time: 1.40
+epoch 20, iter  501: loss: 0.0099 (0.0143) | load time: 0.07 | back time: 1.40
+epoch 20, iter  601: loss: 0.0078 (0.0143) | load time: 0.08 | back time: 1.42
+epoch 20, iter  701: loss: 0.0099 (0.0143) | load time: 0.08 | back time: 1.41
+epoch 20, iter  801: loss: 0.0076 (0.0143) | load time: 0.07 | back time: 1.40
+epoch 20, iter  901: loss: 0.0229 (0.0143) | load time: 0.09 | back time: 1.40
+epoch 20, iter 1001: loss: 0.0126 (0.0143) | load time: 0.11 | back time: 1.41
+epoch 20, iter 1101: loss: 0.0160 (0.0143) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+epoch 21, iter    1: loss: 0.0207 (0.0143) | load time: 0.08 | back time: 1.41
+epoch 21, iter  101: loss: 0.0076 (0.0143) | load time: 0.08 | back time: 1.40
+epoch 21, iter  201: loss: 0.0129 (0.0143) | load time: 0.08 | back time: 1.41
+epoch 21, iter  301: loss: 0.0194 (0.0143) | load time: 0.08 | back time: 1.42
+epoch 21, iter  401: loss: 0.0056 (0.0143) | load time: 0.07 | back time: 1.40
+epoch 21, iter  501: loss: 0.0185 (0.0143) | load time: 0.08 | back time: 1.40
+epoch 21, iter  601: loss: 0.0166 (0.0143) | load time: 0.07 | back time: 1.40
+epoch 21, iter  701: loss: 0.0082 (0.0143) | load time: 0.07 | back time: 1.40
+epoch 21, iter  801: loss: 0.0192 (0.0143) | load time: 0.08 | back time: 1.41
+epoch 21, iter  901: loss: 0.0066 (0.0142) | load time: 0.07 | back time: 1.41
+epoch 21, iter 1001: loss: 0.0097 (0.0142) | load time: 0.08 | back time: 1.41
+epoch 21, iter 1101: loss: 0.0071 (0.0142) | load time: 0.07 | back time: 1.40
+saving current epoch model ...
+epoch 22, iter    1: loss: 0.0124 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 22, iter  101: loss: 0.0131 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 22, iter  201: loss: 0.0251 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 22, iter  301: loss: 0.0140 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 22, iter  401: loss: 0.0189 (0.0142) | load time: 0.07 | back time: 1.41
+epoch 22, iter  501: loss: 0.0133 (0.0142) | load time: 0.08 | back time: 1.40
+epoch 22, iter  601: loss: 0.0090 (0.0142) | load time: 0.08 | back time: 1.41
+epoch 22, iter  701: loss: 0.0165 (0.0142) | load time: 0.07 | back time: 1.41
+epoch 22, iter  801: loss: 0.0199 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 22, iter  901: loss: 0.0113 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 22, iter 1001: loss: 0.0168 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 22, iter 1101: loss: 0.0179 (0.0142) | load time: 0.07 | back time: 1.40
+saving current epoch model ...
+epoch 23, iter    1: loss: 0.0095 (0.0142) | load time: 0.07 | back time: 1.39
+epoch 23, iter  101: loss: 0.0123 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 23, iter  201: loss: 0.0131 (0.0142) | load time: 0.07 | back time: 1.40
+epoch 23, iter  301: loss: 0.0059 (0.0142) | load time: 0.08 | back time: 1.40
+epoch 23, iter  401: loss: 0.0148 (0.0141) | load time: 0.07 | back time: 1.40
+epoch 23, iter  501: loss: 0.0092 (0.0141) | load time: 0.08 | back time: 1.41
+epoch 23, iter  601: loss: 0.0129 (0.0141) | load time: 0.11 | back time: 1.45
+epoch 23, iter  701: loss: 0.0061 (0.0141) | load time: 0.09 | back time: 1.40
+epoch 23, iter  801: loss: 0.0113 (0.0141) | load time: 0.13 | back time: 1.41
+epoch 23, iter  901: loss: 0.0108 (0.0141) | load time: 0.11 | back time: 1.40
+epoch 23, iter 1001: loss: 0.0128 (0.0141) | load time: 0.10 | back time: 1.40
+epoch 23, iter 1101: loss: 0.0105 (0.0141) | load time: 0.09 | back time: 1.40
+saving current epoch model ...
+epoch 24, iter    1: loss: 0.0183 (0.0141) | load time: 1.07 | back time: 1.42
+epoch 24, iter  101: loss: 0.0086 (0.0141) | load time: 0.09 | back time: 1.40
+epoch 24, iter  201: loss: 0.0088 (0.0141) | load time: 0.09 | back time: 1.41
+epoch 24, iter  301: loss: 0.0203 (0.0141) | load time: 0.10 | back time: 1.42
+epoch 24, iter  401: loss: 0.0070 (0.0141) | load time: 0.08 | back time: 1.41
+epoch 24, iter  501: loss: 0.0103 (0.0141) | load time: 0.08 | back time: 1.41
+epoch 24, iter  601: loss: 0.0140 (0.0141) | load time: 0.08 | back time: 1.40
+epoch 24, iter  701: loss: 0.0163 (0.0141) | load time: 0.08 | back time: 1.40
+epoch 24, iter  801: loss: 0.0115 (0.0141) | load time: 0.07 | back time: 1.40
+epoch 24, iter  901: loss: 0.0054 (0.0141) | load time: 0.07 | back time: 1.40
+epoch 24, iter 1001: loss: 0.0123 (0.0141) | load time: 0.08 | back time: 1.40
+epoch 24, iter 1101: loss: 0.0075 (0.0141) | load time: 0.08 | back time: 1.41
+saving current epoch model ...
+epoch 25, iter    1: loss: 0.0058 (0.0141) | load time: 0.07 | back time: 1.40
+epoch 25, iter  101: loss: 0.0099 (0.0140) | load time: 0.08 | back time: 1.40
+epoch 25, iter  201: loss: 0.0102 (0.0140) | load time: 0.08 | back time: 1.40
+epoch 25, iter  301: loss: 0.0090 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 25, iter  401: loss: 0.0133 (0.0140) | load time: 0.08 | back time: 1.40
+epoch 25, iter  501: loss: 0.0124 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 25, iter  601: loss: 0.0071 (0.0140) | load time: 0.07 | back time: 1.40
+epoch 25, iter  701: loss: 0.0117 (0.0140) | load time: 0.07 | back time: 1.40
+epoch 25, iter  801: loss: 0.0086 (0.0140) | load time: 0.07 | back time: 1.41
+epoch 25, iter  901: loss: 0.0134 (0.0140) | load time: 0.07 | back time: 1.40
+epoch 25, iter 1001: loss: 0.0104 (0.0140) | load time: 0.07 | back time: 1.40
+epoch 25, iter 1101: loss: 0.0158 (0.0140) | load time: 0.07 | back time: 1.40
+saving current epoch model ...
+epoch 26, iter    1: loss: 0.0123 (0.0140) | load time: 0.09 | back time: 1.41
+epoch 26, iter  101: loss: 0.0084 (0.0140) | load time: 0.11 | back time: 1.40
+epoch 26, iter  201: loss: 0.0097 (0.0140) | load time: 0.08 | back time: 1.40
+epoch 26, iter  301: loss: 0.0144 (0.0140) | load time: 0.09 | back time: 1.41
+epoch 26, iter  401: loss: 0.0149 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 26, iter  501: loss: 0.0204 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 26, iter  601: loss: 0.0175 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 26, iter  701: loss: 0.0187 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 26, iter  801: loss: 0.0082 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 26, iter  901: loss: 0.0102 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 26, iter 1001: loss: 0.0137 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 26, iter 1101: loss: 0.0172 (0.0140) | load time: 0.08 | back time: 1.41
+saving current epoch model ...
+epoch 27, iter    1: loss: 0.0154 (0.0140) | load time: 0.07 | back time: 1.40
+epoch 27, iter  101: loss: 0.0124 (0.0140) | load time: 0.08 | back time: 1.40
+epoch 27, iter  201: loss: 0.0077 (0.0140) | load time: 0.07 | back time: 1.41
+epoch 27, iter  301: loss: 0.0157 (0.0140) | load time: 0.08 | back time: 1.41
+epoch 27, iter  401: loss: 0.0081 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 27, iter  501: loss: 0.0143 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 27, iter  601: loss: 0.0124 (0.0139) | load time: 0.08 | back time: 1.40
+epoch 27, iter  701: loss: 0.0185 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 27, iter  801: loss: 0.0092 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 27, iter  901: loss: 0.0111 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 27, iter 1001: loss: 0.0179 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 27, iter 1101: loss: 0.0080 (0.0139) | load time: 0.08 | back time: 1.41
+saving current epoch model ...
+epoch 28, iter    1: loss: 0.0137 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 28, iter  101: loss: 0.0181 (0.0139) | load time: 0.07 | back time: 1.41
+epoch 28, iter  201: loss: 0.0123 (0.0139) | load time: 0.08 | back time: 1.40
+epoch 28, iter  301: loss: 0.0174 (0.0139) | load time: 0.08 | back time: 1.41
+epoch 28, iter  401: loss: 0.0094 (0.0139) | load time: 0.08 | back time: 1.41
+epoch 28, iter  501: loss: 0.0147 (0.0139) | load time: 0.08 | back time: 1.41
+epoch 28, iter  601: loss: 0.0102 (0.0139) | load time: 0.08 | back time: 1.41
+epoch 28, iter  701: loss: 0.0175 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 28, iter  801: loss: 0.0107 (0.0139) | load time: 0.07 | back time: 1.41
+epoch 28, iter  901: loss: 0.0174 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 28, iter 1001: loss: 0.0131 (0.0139) | load time: 0.08 | back time: 1.40
+epoch 28, iter 1101: loss: 0.0125 (0.0139) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+epoch 29, iter    1: loss: 0.0109 (0.0139) | load time: 0.07 | back time: 1.40
+epoch 29, iter  101: loss: 0.0124 (0.0139) | load time: 0.09 | back time: 1.41
+epoch 29, iter  201: loss: 0.0118 (0.0139) | load time: 0.08 | back time: 1.40
+epoch 29, iter  301: loss: 0.0268 (0.0139) | load time: 0.08 | back time: 1.40
+epoch 29, iter  401: loss: 0.0146 (0.0139) | load time: 0.08 | back time: 1.41
+epoch 29, iter  501: loss: 0.0174 (0.0139) | load time: 0.08 | back time: 1.39
+epoch 29, iter  601: loss: 0.0165 (0.0139) | load time: 0.09 | back time: 1.41
+epoch 29, iter  701: loss: 0.0088 (0.0139) | load time: 0.08 | back time: 1.41
+epoch 29, iter  801: loss: 0.0122 (0.0139) | load time: 0.08 | back time: 1.40
+epoch 29, iter  901: loss: 0.0239 (0.0138) | load time: 0.08 | back time: 1.41
+epoch 29, iter 1001: loss: 0.0079 (0.0138) | load time: 0.08 | back time: 1.41
+epoch 29, iter 1101: loss: 0.0074 (0.0138) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+epoch 30, iter    1: loss: 0.0141 (0.0138) | load time: 0.08 | back time: 1.40
+epoch 30, iter  101: loss: 0.0245 (0.0138) | load time: 0.08 | back time: 1.40
+epoch 30, iter  201: loss: 0.0087 (0.0138) | load time: 0.08 | back time: 1.41
+epoch 30, iter  301: loss: 0.0203 (0.0138) | load time: 0.08 | back time: 1.40
+epoch 30, iter  401: loss: 0.0123 (0.0138) | load time: 0.08 | back time: 1.40
+epoch 30, iter  501: loss: 0.0130 (0.0138) | load time: 0.08 | back time: 1.41
+epoch 30, iter  601: loss: 0.0133 (0.0138) | load time: 0.08 | back time: 1.41
+epoch 30, iter  701: loss: 0.0189 (0.0138) | load time: 0.08 | back time: 1.40
+epoch 30, iter  801: loss: 0.0250 (0.0138) | load time: 0.07 | back time: 1.41
+epoch 30, iter  901: loss: 0.0186 (0.0138) | load time: 0.08 | back time: 1.41
+epoch 30, iter 1001: loss: 0.0080 (0.0138) | load time: 0.08 | back time: 1.41
+epoch 30, iter 1101: loss: 0.0176 (0.0138) | load time: 0.08 | back time: 1.40
+saving current epoch model ...
+Training Finished.
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:29,  1.18it/s]  6%|▌         | 2/36 [00:01<00:30,  1.11it/s]  8%|▊         | 3/36 [00:02<00:28,  1.14it/s] 11%|█         | 4/36 [00:03<00:27,  1.16it/s] 14%|█▍        | 5/36 [00:04<00:26,  1.17it/s] 17%|█▋        | 6/36 [00:05<00:25,  1.17it/s] 19%|█▉        | 7/36 [00:06<00:24,  1.17it/s] 22%|██▏       | 8/36 [00:06<00:24,  1.14it/s] 25%|██▌       | 9/36 [00:07<00:23,  1.15it/s] 28%|██▊       | 10/36 [00:08<00:22,  1.16it/s] 31%|███       | 11/36 [00:09<00:21,  1.17it/s] 33%|███▎      | 12/36 [00:10<00:20,  1.17it/s] 36%|███▌      | 13/36 [00:11<00:20,  1.14it/s] 39%|███▉      | 14/36 [00:12<00:19,  1.15it/s] 42%|████▏     | 15/36 [00:13<00:18,  1.11it/s] 44%|████▍     | 16/36 [00:13<00:17,  1.13it/s] 47%|████▋     | 17/36 [00:14<00:16,  1.14it/s] 50%|█████     | 18/36 [00:15<00:15,  1.15it/s] 53%|█████▎    | 19/36 [00:16<00:15,  1.08it/s] 56%|█████▌    | 20/36 [00:17<00:14,  1.10it/s] 58%|█████▊    | 21/36 [00:18<00:13,  1.13it/s] 61%|██████    | 22/36 [00:19<00:12,  1.14it/s] 64%|██████▍   | 23/36 [00:20<00:11,  1.15it/s] 67%|██████▋   | 24/36 [00:20<00:10,  1.16it/s] 69%|██████▉   | 25/36 [00:21<00:09,  1.16it/s] 72%|███████▏  | 26/36 [00:22<00:08,  1.17it/s] 75%|███████▌  | 27/36 [00:23<00:08,  1.12it/s] 78%|███████▊  | 28/36 [00:24<00:07,  1.11it/s] 81%|████████  | 29/36 [00:25<00:06,  1.10it/s] 83%|████████▎ | 30/36 [00:26<00:05,  1.12it/s] 86%|████████▌ | 31/36 [00:27<00:04,  1.13it/s] 89%|████████▉ | 32/36 [00:28<00:04,  1.14s/it] 92%|█████████▏| 33/36 [00:30<00:03,  1.31s/it] 94%|█████████▍| 34/36 [00:32<00:02,  1.43s/it] 97%|█████████▋| 35/36 [00:34<00:01,  1.58s/it]100%|██████████| 36/36 [00:35<00:00,  1.61s/it]100%|██████████| 36/36 [00:35<00:00,  1.00it/s]
+Building model ... ({'type': 'HGwIv2', 'name': 'rodnet-hg1wiv2-win16-mnet-dcn', 'max_dets': 20, 'peak_thres': 0.3, 'ols_thres': 0.3, 'stacked_num': 1, 'mnet_cfg': (4, 32), 'dcn': True})
+Traceback (most recent call last):
+  File "/home/zhouhaoyi/zhy/RODNet/tools/train.py", line 168, in <module>
+    rodnet = RODNet(in_channels=in_chirps, n_class=n_class_train, stacked_num=stacked_num,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zhouhaoyi/zhy/RODNet/rodnet/models/rodnet_hgwi_v2.py", line 18, in __init__
+    self.conv_op = DeformConvPack3D
+                   ^^^^^^^^^^^^^^^^
+NameError: name 'DeformConvPack3D' is not defined
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+Warning: DCN modules are not correctly imported!
+DCN 导入失败的真实原因是: cannot import name 'DeformConvPack3D' from 'rodnet.ops.dcn' (/home/zhouhaoyi/zhy/RODNet/rodnet/ops/dcn/__init__.py)
+Traceback (most recent call last):
+  File "/home/zhouhaoyi/zhy/RODNet/tools/train.py", line 66, in <module>
+    from rodnet.models import RODNetHGwIDCN as RODNet
+  File "/home/zhouhaoyi/zhy/RODNet/rodnet/models/__init__.py", line 7, in <module>
+    from .rodnet_hgwi_v2 import RODNetHGwIDCN
+  File "/home/zhouhaoyi/zhy/RODNet/rodnet/models/rodnet_hgwi_v2.py", line 11, in <module>
+    raise e  # 强行抛出真实异常
+    ^^^^^^^
+  File "/home/zhouhaoyi/zhy/RODNet/rodnet/models/rodnet_hgwi_v2.py", line 8, in <module>
+    from ..ops.dcn import DeformConvPack3D
+ImportError: cannot import name 'DeformConvPack3D' from 'rodnet.ops.dcn' (/home/zhouhaoyi/zhy/RODNet/rodnet/ops/dcn/__init__.py)
+Building dataloader ... (Mode: normal)
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:00<00:29,  1.17it/s]  6%|▌         | 2/36 [00:01<00:30,  1.10it/s]  8%|▊         | 3/36 [00:02<00:29,  1.14it/s] 11%|█         | 4/36 [00:03<00:27,  1.15it/s] 14%|█▍        | 5/36 [00:04<00:26,  1.16it/s] 17%|█▋        | 6/36 [00:05<00:25,  1.17it/s] 19%|█▉        | 7/36 [00:06<00:24,  1.17it/s] 22%|██▏       | 8/36 [00:06<00:24,  1.14it/s] 25%|██▌       | 9/36 [00:07<00:18,  1.48it/s] 28%|██▊       | 10/36 [00:07<00:13,  1.88it/s] 31%|███       | 11/36 [00:07<00:10,  2.36it/s] 33%|███▎      | 12/36 [00:07<00:10,  2.39it/s] 36%|███▌      | 13/36 [00:09<00:14,  1.63it/s] 39%|███▉      | 14/36 [00:10<00:15,  1.38it/s] 42%|████▏     | 15/36 [00:10<00:16,  1.29it/s] 44%|████▍     | 16/36 [00:11<00:15,  1.32it/s] 47%|████▋     | 17/36 [00:12<00:13,  1.37it/s] 50%|█████     | 18/36 [00:13<00:14,  1.22it/s] 53%|█████▎    | 19/36 [00:14<00:15,  1.08it/s] 56%|█████▌    | 20/36 [00:15<00:15,  1.03it/s] 58%|█████▊    | 21/36 [00:16<00:14,  1.04it/s] 61%|██████    | 22/36 [00:17<00:13,  1.03it/s] 64%|██████▍   | 23/36 [00:18<00:12,  1.03it/s] 67%|██████▋   | 24/36 [00:19<00:11,  1.07it/s] 69%|██████▉   | 25/36 [00:19<00:08,  1.31it/s] 72%|███████▏  | 26/36 [00:20<00:06,  1.53it/s] 75%|███████▌  | 27/36 [00:20<00:05,  1.62it/s] 78%|███████▊  | 28/36 [00:20<00:04,  1.87it/s] 81%|████████  | 29/36 [00:21<00:03,  2.05it/s] 83%|████████▎ | 30/36 [00:21<00:02,  2.02it/s] 86%|████████▌ | 31/36 [00:22<00:02,  2.14it/s] 89%|████████▉ | 32/36 [00:23<00:02,  1.82it/s] 92%|█████████▏| 33/36 [00:23<00:01,  1.61it/s] 94%|█████████▍| 34/36 [00:24<00:01,  1.53it/s] 97%|█████████▋| 35/36 [00:25<00:00,  1.45it/s]100%|██████████| 36/36 [00:25<00:00,  1.49it/s]100%|██████████| 36/36 [00:25<00:00,  1.39it/s]
+Building model ... ({'type': 'HGwIv2', 'name': 'rodnet-hg1wiv2-win16-mnet-dcn', 'max_dets': 20, 'peak_thres': 0.3, 'ols_thres': 0.3, 'stacked_num': 1, 'mnet_cfg': (4, 32), 'dcn': True})
+Model name: rodnet-hg1wiv2-win16-mnet-dcn-20260319-143923
+Number of sequences to train: 36
+Training dataset length: 8972
+Batch size: 2
+Number of iterations in each epoch: 4486
+epoch  1, iter    1: loss: 0.6931 (0.6931) | load time: 0.05 | back time: 2.08
+epoch  1, iter  101: loss: 0.0212 (0.0896) | load time: 0.03 | back time: 0.78
+epoch  1, iter  201: loss: 0.0138 (0.0618) | load time: 0.04 | back time: 0.78
+epoch  1, iter  301: loss: 0.0347 (0.0513) | load time: 0.02 | back time: 0.78
+epoch  1, iter  401: loss: 0.0169 (0.0458) | load time: 0.07 | back time: 0.79
+epoch  1, iter  501: loss: 0.0366 (0.0423) | load time: 0.03 | back time: 0.79
+epoch  1, iter  601: loss: 0.0571 (0.0401) | load time: 0.02 | back time: 1.59
+epoch  1, iter  701: loss: 0.0264 (0.0384) | load time: 0.02 | back time: 1.58
+epoch  1, iter  801: loss: 0.0307 (0.0369) | load time: 0.06 | back time: 1.58
+epoch  1, iter  901: loss: 0.0367 (0.0361) | load time: 0.04 | back time: 1.62
+epoch  1, iter 1001: loss: 0.0159 (0.0351) | load time: 0.07 | back time: 1.60
+epoch  1, iter 1101: loss: 0.0353 (0.0344) | load time: 0.06 | back time: 1.58
+epoch  1, iter 1201: loss: 0.0507 (0.0338) | load time: 0.02 | back time: 1.60
+epoch  1, iter 1301: loss: 0.0564 (0.0333) | load time: 0.04 | back time: 1.57
+epoch  1, iter 1401: loss: 0.0122 (0.0327) | load time: 0.04 | back time: 1.62
+epoch  1, iter 1501: loss: 0.0157 (0.0322) | load time: 0.05 | back time: 1.58
+epoch  1, iter 1601: loss: 0.0133 (0.0315) | load time: 0.05 | back time: 0.78
+epoch  1, iter 1701: loss: 0.0269 (0.0309) | load time: 0.04 | back time: 1.57
+epoch  1, iter 1801: loss: 0.0104 (0.0305) | load time: 0.02 | back time: 1.13
+epoch  1, iter 1901: loss: 0.0105 (0.0300) | load time: 0.05 | back time: 1.57
+epoch  1, iter 2001: loss: 0.0168 (0.0296) | load time: 0.04 | back time: 1.59
+epoch  1, iter 2101: loss: 0.0342 (0.0292) | load time: 1.34 | back time: 1.63
+epoch  1, iter 2201: loss: 0.0178 (0.0287) | load time: 0.06 | back time: 1.59
+epoch  1, iter 2301: loss: 0.0148 (0.0284) | load time: 0.05 | back time: 1.58
+epoch  1, iter 2401: loss: 0.0127 (0.0280) | load time: 0.04 | back time: 1.60
+epoch  1, iter 2501: loss: 0.0058 (0.0277) | load time: 0.04 | back time: 1.56
+epoch  1, iter 2601: loss: 0.0308 (0.0273) | load time: 0.05 | back time: 1.63
+epoch  1, iter 2701: loss: 0.0090 (0.0270) | load time: 0.03 | back time: 1.57
+epoch  1, iter 2801: loss: 0.0126 (0.0267) | load time: 0.05 | back time: 1.58
+epoch  1, iter 2901: loss: 0.0099 (0.0265) | load time: 0.06 | back time: 1.58
+epoch  1, iter 3001: loss: 0.0094 (0.0263) | load time: 0.02 | back time: 1.58
+epoch  1, iter 3101: loss: 0.0229 (0.0261) | load time: 0.06 | back time: 1.62
+epoch  1, iter 3201: loss: 0.0052 (0.0259) | load time: 0.05 | back time: 1.58
+epoch  1, iter 3301: loss: 0.0100 (0.0257) | load time: 0.03 | back time: 0.78
+epoch  1, iter 3401: loss: 0.0304 (0.0255) | load time: 0.05 | back time: 1.59
+epoch  1, iter 3501: loss: 0.0118 (0.0252) | load time: 0.03 | back time: 1.59
+epoch  1, iter 3601: loss: 0.0091 (0.0251) | load time: 0.03 | back time: 1.58
+epoch  1, iter 3701: loss: 0.0069 (0.0250) | load time: 0.02 | back time: 1.60
+epoch  1, iter 3801: loss: 0.0140 (0.0248) | load time: 0.03 | back time: 1.58
+epoch  1, iter 3901: loss: 0.0223 (0.0246) | load time: 0.04 | back time: 1.57
+epoch  1, iter 4001: loss: 0.0262 (0.0244) | load time: 0.03 | back time: 1.60
+epoch  1, iter 4101: loss: 0.0281 (0.0243) | load time: 0.04 | back time: 0.98
+epoch  1, iter 4201: loss: 0.0032 (0.0241) | load time: 0.02 | back time: 1.60
+epoch  1, iter 4301: loss: 0.0170 (0.0240) | load time: 0.02 | back time: 0.79
+epoch  1, iter 4401: loss: 0.0079 (0.0239) | load time: 0.03 | back time: 1.59
+saving current epoch model ...
+epoch  2, iter    1: loss: 0.0129 (0.0237) | load time: 0.02 | back time: 1.63
+epoch  2, iter  101: loss: 0.0043 (0.0235) | load time: 0.02 | back time: 1.58
+epoch  2, iter  201: loss: 0.0080 (0.0234) | load time: 0.02 | back time: 1.60
+epoch  2, iter  301: loss: 0.0068 (0.0233) | load time: 0.02 | back time: 0.79
+epoch  2, iter  401: loss: 0.0099 (0.0232) | load time: 0.02 | back time: 1.59
+epoch  2, iter  501: loss: 0.0262 (0.0231) | load time: 0.02 | back time: 0.79
+epoch  2, iter  601: loss: 0.0110 (0.0230) | load time: 0.02 | back time: 1.64
+epoch  2, iter  701: loss: 0.0085 (0.0228) | load time: 0.02 | back time: 1.58
+epoch  2, iter  801: loss: 0.0239 (0.0227) | load time: 0.02 | back time: 1.58
+epoch  2, iter  901: loss: 0.0082 (0.0226) | load time: 0.02 | back time: 1.61
+epoch  2, iter 1001: loss: 0.0139 (0.0225) | load time: 0.02 | back time: 1.58
+epoch  2, iter 1101: loss: 0.0614 (0.0224) | load time: 0.02 | back time: 1.58
+epoch  2, iter 1201: loss: 0.0329 (0.0223) | load time: 0.02 | back time: 1.59
+epoch  2, iter 1301: loss: 0.0162 (0.0222) | load time: 0.02 | back time: 1.57
+epoch  2, iter 1401: loss: 0.0243 (0.0221) | load time: 0.03 | back time: 1.60
+epoch  2, iter 1501: loss: 0.0223 (0.0220) | load time: 0.02 | back time: 1.59
+epoch  2, iter 1601: loss: 0.0085 (0.0219) | load time: 0.02 | back time: 1.55
+epoch  2, iter 1701: loss: 0.0125 (0.0218) | load time: 0.02 | back time: 1.63
+epoch  2, iter 1801: loss: 0.0095 (0.0217) | load time: 0.02 | back time: 1.59
+epoch  2, iter 1901: loss: 0.0270 (0.0217) | load time: 0.02 | back time: 1.60
+epoch  2, iter 2001: loss: 0.0084 (0.0216) | load time: 0.02 | back time: 1.60
+epoch  2, iter 2101: loss: 0.0083 (0.0215) | load time: 0.01 | back time: 1.60
+epoch  2, iter 2201: loss: 0.0059 (0.0214) | load time: 0.02 | back time: 1.58
+epoch  2, iter 2301: loss: 0.0150 (0.0213) | load time: 0.02 | back time: 1.59
+epoch  2, iter 2401: loss: 0.0240 (0.0212) | load time: 0.02 | back time: 0.78
+epoch  2, iter 2501: loss: 0.0048 (0.0212) | load time: 0.02 | back time: 1.57
+epoch  2, iter 2601: loss: 0.0129 (0.0211) | load time: 0.02 | back time: 1.59
+epoch  2, iter 2701: loss: 0.0135 (0.0210) | load time: 0.02 | back time: 1.57
+epoch  2, iter 2801: loss: 0.0160 (0.0210) | load time: 0.09 | back time: 1.64
+epoch  2, iter 2901: loss: 0.0431 (0.0209) | load time: 0.02 | back time: 1.59
+epoch  2, iter 3001: loss: 0.0201 (0.0208) | load time: 0.02 | back time: 1.59
+epoch  2, iter 3101: loss: 0.0229 (0.0208) | load time: 0.02 | back time: 1.59
+epoch  2, iter 3201: loss: 0.0102 (0.0207) | load time: 0.02 | back time: 1.59
+epoch  2, iter 3301: loss: 0.0102 (0.0207) | load time: 0.03 | back time: 1.59
+epoch  2, iter 3401: loss: 0.0041 (0.0206) | load time: 0.02 | back time: 1.44
+epoch  2, iter 3501: loss: 0.0071 (0.0205) | load time: 0.03 | back time: 1.59
+epoch  2, iter 3601: loss: 0.0516 (0.0205) | load time: 0.02 | back time: 1.58
+epoch  2, iter 3701: loss: 0.0224 (0.0204) | load time: 0.43 | back time: 0.78
+epoch  2, iter 3801: loss: 0.0121 (0.0203) | load time: 0.02 | back time: 1.58
+epoch  2, iter 3901: loss: 0.0071 (0.0203) | load time: 0.02 | back time: 1.58
+epoch  2, iter 4001: loss: 0.0260 (0.0202) | load time: 0.02 | back time: 1.59
+epoch  2, iter 4101: loss: 0.0037 (0.0201) | load time: 0.02 | back time: 1.57
+epoch  2, iter 4201: loss: 0.0148 (0.0201) | load time: 0.02 | back time: 1.59
+epoch  2, iter 4301: loss: 0.0245 (0.0200) | load time: 0.03 | back time: 1.61
+epoch  2, iter 4401: loss: 0.0242 (0.0199) | load time: 0.02 | back time: 1.63
+saving current epoch model ...
+epoch  3, iter    1: loss: 0.0030 (0.0198) | load time: 0.04 | back time: 1.59
+epoch  3, iter  101: loss: 0.0231 (0.0198) | load time: 0.67 | back time: 0.79
+epoch  3, iter  201: loss: 0.0086 (0.0197) | load time: 0.03 | back time: 1.59
+epoch  3, iter  301: loss: 0.0240 (0.0197) | load time: 0.03 | back time: 1.59
+epoch  3, iter  401: loss: 0.0300 (0.0197) | load time: 0.02 | back time: 1.60
+epoch  3, iter  501: loss: 0.0130 (0.0196) | load time: 0.02 | back time: 1.59
+epoch  3, iter  601: loss: 0.0413 (0.0196) | load time: 0.04 | back time: 1.40
+epoch  3, iter  701: loss: 0.0223 (0.0195) | load time: 0.02 | back time: 1.59
+epoch  3, iter  801: loss: 0.0015 (0.0195) | load time: 0.03 | back time: 1.60
+epoch  3, iter  901: loss: 0.0390 (0.0194) | load time: 0.03 | back time: 1.60
+epoch  3, iter 1001: loss: 0.0053 (0.0194) | load time: 0.03 | back time: 1.58
+epoch  3, iter 1101: loss: 0.0033 (0.0194) | load time: 0.03 | back time: 0.79
+epoch  3, iter 1201: loss: 0.0299 (0.0193) | load time: 0.03 | back time: 1.58
+epoch  3, iter 1301: loss: 0.0267 (0.0193) | load time: 0.03 | back time: 0.95
+epoch  3, iter 1401: loss: 0.0066 (0.0192) | load time: 0.02 | back time: 1.58
+epoch  3, iter 1501: loss: 0.0256 (0.0192) | load time: 0.03 | back time: 1.63
+epoch  3, iter 1601: loss: 0.0040 (0.0191) | load time: 0.03 | back time: 1.60
+epoch  3, iter 1701: loss: 0.0164 (0.0191) | load time: 0.04 | back time: 1.59
+epoch  3, iter 1801: loss: 0.0042 (0.0190) | load time: 0.03 | back time: 1.58
+epoch  3, iter 1901: loss: 0.0109 (0.0190) | load time: 0.04 | back time: 1.59
+epoch  3, iter 2001: loss: 0.0072 (0.0189) | load time: 0.03 | back time: 1.61
+epoch  3, iter 2101: loss: 0.0155 (0.0189) | load time: 0.02 | back time: 1.58
+epoch  3, iter 2201: loss: 0.0079 (0.0189) | load time: 0.03 | back time: 0.79
+epoch  3, iter 2301: loss: 0.0059 (0.0188) | load time: 0.02 | back time: 1.58
+epoch  3, iter 2401: loss: 0.0099 (0.0188) | load time: 0.02 | back time: 1.58
+epoch  3, iter 2501: loss: 0.0109 (0.0188) | load time: 0.02 | back time: 1.58
+epoch  3, iter 2601: loss: 0.0097 (0.0187) | load time: 0.02 | back time: 1.58
+epoch  3, iter 2701: loss: 0.0115 (0.0187) | load time: 0.02 | back time: 1.63
+epoch  3, iter 2801: loss: 0.0356 (0.0186) | load time: 0.03 | back time: 1.59
+epoch  3, iter 2901: loss: 0.0039 (0.0186) | load time: 0.03 | back time: 1.58
+epoch  3, iter 3001: loss: 0.0087 (0.0186) | load time: 0.02 | back time: 1.59
+epoch  3, iter 3101: loss: 0.0064 (0.0186) | load time: 0.02 | back time: 1.58
+epoch  3, iter 3201: loss: 0.0060 (0.0185) | load time: 0.02 | back time: 1.63
+epoch  3, iter 3301: loss: 0.0097 (0.0185) | load time: 0.02 | back time: 1.59
+epoch  3, iter 3401: loss: 0.0037 (0.0184) | load time: 0.02 | back time: 1.63
+epoch  3, iter 3501: loss: 0.0198 (0.0184) | load time: 0.02 | back time: 1.60
+epoch  3, iter 3601: loss: 0.0070 (0.0184) | load time: 0.03 | back time: 1.23
+epoch  3, iter 3701: loss: 0.0060 (0.0183) | load time: 0.02 | back time: 1.61
+epoch  3, iter 3801: loss: 0.0241 (0.0183) | load time: 0.02 | back time: 1.59
+epoch  3, iter 3901: loss: 0.0073 (0.0183) | load time: 0.02 | back time: 1.60
+epoch  3, iter 4001: loss: 0.0063 (0.0183) | load time: 0.02 | back time: 1.58
+epoch  3, iter 4101: loss: 0.0271 (0.0183) | load time: 0.02 | back time: 1.63
+epoch  3, iter 4201: loss: 0.0104 (0.0182) | load time: 0.02 | back time: 1.64
+epoch  3, iter 4301: loss: 0.0032 (0.0182) | load time: 0.02 | back time: 0.78
+epoch  3, iter 4401: loss: 0.0261 (0.0182) | load time: 0.02 | back time: 1.60
+saving current epoch model ...
+epoch  4, iter    1: loss: 0.0264 (0.0181) | load time: 0.02 | back time: 1.55
+epoch  4, iter  101: loss: 0.0695 (0.0181) | load time: 0.02 | back time: 1.60
+epoch  4, iter  201: loss: 0.0063 (0.0181) | load time: 0.02 | back time: 1.59
+epoch  4, iter  301: loss: 0.0106 (0.0180) | load time: 0.02 | back time: 1.58
+epoch  4, iter  401: loss: 0.0028 (0.0180) | load time: 0.02 | back time: 1.58
+epoch  4, iter  501: loss: 0.0103 (0.0180) | load time: 0.02 | back time: 1.64
+epoch  4, iter  601: loss: 0.0030 (0.0179) | load time: 0.03 | back time: 0.78
+epoch  4, iter  701: loss: 0.0015 (0.0179) | load time: 0.03 | back time: 0.79
+epoch  4, iter  801: loss: 0.0050 (0.0179) | load time: 0.02 | back time: 0.78
+epoch  4, iter  901: loss: 0.0106 (0.0179) | load time: 0.02 | back time: 0.78
+epoch  4, iter 1001: loss: 0.0167 (0.0178) | load time: 0.02 | back time: 0.79
+epoch  4, iter 1101: loss: 0.0171 (0.0178) | load time: 0.02 | back time: 0.79
+epoch  4, iter 1201: loss: 0.0115 (0.0178) | load time: 0.02 | back time: 0.79
+epoch  4, iter 1301: loss: 0.0240 (0.0178) | load time: 0.02 | back time: 0.78
+epoch  4, iter 1401: loss: 0.0117 (0.0178) | load time: 0.02 | back time: 0.79
+epoch  4, iter 1501: loss: 0.0056 (0.0177) | load time: 0.02 | back time: 0.78
+epoch  4, iter 1601: loss: 0.0058 (0.0177) | load time: 0.02 | back time: 0.78
+epoch  4, iter 1701: loss: 0.0499 (0.0177) | load time: 0.02 | back time: 0.78
+epoch  4, iter 1801: loss: 0.0076 (0.0176) | load time: 0.02 | back time: 0.78
+epoch  4, iter 1901: loss: 0.0284 (0.0176) | load time: 0.02 | back time: 0.79
+epoch  4, iter 2001: loss: 0.0068 (0.0176) | load time: 0.02 | back time: 0.79
+epoch  4, iter 2101: loss: 0.0165 (0.0175) | load time: 0.02 | back time: 0.79
+epoch  4, iter 2201: loss: 0.0241 (0.0175) | load time: 0.02 | back time: 0.78
+epoch  4, iter 2301: loss: 0.0095 (0.0175) | load time: 0.02 | back time: 0.78
+epoch  4, iter 2401: loss: 0.0069 (0.0175) | load time: 0.02 | back time: 0.80
+epoch  4, iter 2501: loss: 0.0223 (0.0175) | load time: 0.02 | back time: 0.78
+epoch  4, iter 2601: loss: 0.0073 (0.0175) | load time: 0.02 | back time: 0.80
+epoch  4, iter 2701: loss: 0.0041 (0.0175) | load time: 0.02 | back time: 0.78
+epoch  4, iter 2801: loss: 0.0079 (0.0174) | load time: 0.01 | back time: 0.79
+epoch  4, iter 2901: loss: 0.0071 (0.0174) | load time: 0.02 | back time: 0.78
+epoch  4, iter 3001: loss: 0.0147 (0.0174) | load time: 0.02 | back time: 0.79
+epoch  4, iter 3101: loss: 0.0028 (0.0174) | load time: 0.02 | back time: 0.79
+epoch  4, iter 3201: loss: 0.0169 (0.0174) | load time: 0.02 | back time: 0.78
+epoch  4, iter 3301: loss: 0.0187 (0.0173) | load time: 0.01 | back time: 0.79
+epoch  4, iter 3401: loss: 0.0042 (0.0173) | load time: 0.02 | back time: 0.79
+epoch  4, iter 3501: loss: 0.0064 (0.0173) | load time: 0.02 | back time: 0.80
+epoch  4, iter 3601: loss: 0.0089 (0.0173) | load time: 0.01 | back time: 0.78
+epoch  4, iter 3701: loss: 0.0068 (0.0172) | load time: 0.02 | back time: 0.79
+epoch  4, iter 3801: loss: 0.0212 (0.0172) | load time: 0.02 | back time: 0.79
+epoch  4, iter 3901: loss: 0.0125 (0.0172) | load time: 0.02 | back time: 0.78
+epoch  4, iter 4001: loss: 0.0139 (0.0172) | load time: 0.02 | back time: 0.78
+epoch  4, iter 4101: loss: 0.0187 (0.0172) | load time: 0.02 | back time: 0.79
+epoch  4, iter 4201: loss: 0.0028 (0.0172) | load time: 0.02 | back time: 0.79
+epoch  4, iter 4301: loss: 0.0094 (0.0171) | load time: 0.02 | back time: 0.79
+epoch  4, iter 4401: loss: 0.0082 (0.0171) | load time: 0.02 | back time: 0.78
+saving current epoch model ...
+epoch  5, iter    1: loss: 0.0052 (0.0171) | load time: 0.02 | back time: 0.78
+epoch  5, iter  101: loss: 0.0112 (0.0171) | load time: 0.02 | back time: 0.78
+epoch  5, iter  201: loss: 0.0263 (0.0171) | load time: 0.02 | back time: 0.79
+epoch  5, iter  301: loss: 0.0072 (0.0170) | load time: 0.02 | back time: 0.79
+epoch  5, iter  401: loss: 0.0087 (0.0170) | load time: 0.02 | back time: 0.78
+epoch  5, iter  501: loss: 0.0065 (0.0170) | load time: 0.02 | back time: 0.78
+epoch  5, iter  601: loss: 0.0044 (0.0170) | load time: 0.02 | back time: 0.79
+epoch  5, iter  701: loss: 0.0066 (0.0170) | load time: 0.02 | back time: 0.79
+epoch  5, iter  801: loss: 0.0160 (0.0170) | load time: 0.02 | back time: 0.79
+epoch  5, iter  901: loss: 0.0154 (0.0170) | load time: 0.02 | back time: 0.78
+epoch  5, iter 1001: loss: 0.0053 (0.0169) | load time: 0.02 | back time: 0.79
+epoch  5, iter 1101: loss: 0.0042 (0.0169) | load time: 0.02 | back time: 0.78
+epoch  5, iter 1201: loss: 0.0115 (0.0169) | load time: 0.02 | back time: 0.79
+epoch  5, iter 1301: loss: 0.0105 (0.0169) | load time: 0.02 | back time: 0.79
+epoch  5, iter 1401: loss: 0.0054 (0.0169) | load time: 0.02 | back time: 0.79
+epoch  5, iter 1501: loss: 0.0063 (0.0168) | load time: 0.02 | back time: 0.78
+epoch  5, iter 1601: loss: 0.0206 (0.0168) | load time: 0.02 | back time: 0.79
+epoch  5, iter 1701: loss: 0.0117 (0.0168) | load time: 0.02 | back time: 0.79
+epoch  5, iter 1801: loss: 0.0078 (0.0168) | load time: 0.02 | back time: 0.78
+epoch  5, iter 1901: loss: 0.0304 (0.0168) | load time: 0.01 | back time: 0.79
+epoch  5, iter 2001: loss: 0.0320 (0.0168) | load time: 0.02 | back time: 0.79
+epoch  5, iter 2101: loss: 0.0100 (0.0167) | load time: 0.02 | back time: 0.78
+epoch  5, iter 2201: loss: 0.0129 (0.0167) | load time: 0.02 | back time: 0.78
+epoch  5, iter 2301: loss: 0.0017 (0.0167) | load time: 0.02 | back time: 0.79
+epoch  5, iter 2401: loss: 0.0207 (0.0167) | load time: 0.02 | back time: 0.79
+epoch  5, iter 2501: loss: 0.0055 (0.0167) | load time: 0.02 | back time: 0.78
+epoch  5, iter 2601: loss: 0.0245 (0.0167) | load time: 0.02 | back time: 0.79
+epoch  5, iter 2701: loss: 0.0056 (0.0167) | load time: 0.02 | back time: 0.79
+epoch  5, iter 2801: loss: 0.0099 (0.0166) | load time: 0.02 | back time: 0.79
+epoch  5, iter 2901: loss: 0.0152 (0.0166) | load time: 0.02 | back time: 0.78
+epoch  5, iter 3001: loss: 0.0095 (0.0166) | load time: 0.02 | back time: 0.79
+epoch  5, iter 3101: loss: 0.0043 (0.0166) | load time: 0.02 | back time: 0.79
+epoch  5, iter 3201: loss: 0.0091 (0.0166) | load time: 0.02 | back time: 0.79
+epoch  5, iter 3301: loss: 0.0257 (0.0166) | load time: 0.02 | back time: 0.79
+epoch  5, iter 3401: loss: 0.0180 (0.0166) | load time: 0.02 | back time: 0.80
+epoch  5, iter 3501: loss: 0.0166 (0.0166) | load time: 0.02 | back time: 0.79
+epoch  5, iter 3601: loss: 0.0028 (0.0165) | load time: 0.02 | back time: 0.78
+epoch  5, iter 3701: loss: 0.0105 (0.0165) | load time: 0.02 | back time: 0.79
+epoch  5, iter 3801: loss: 0.0089 (0.0165) | load time: 0.02 | back time: 0.79
+epoch  5, iter 3901: loss: 0.0087 (0.0165) | load time: 0.02 | back time: 0.78
+epoch  5, iter 4001: loss: 0.0077 (0.0165) | load time: 0.02 | back time: 0.79
+epoch  5, iter 4101: loss: 0.0072 (0.0165) | load time: 0.03 | back time: 0.78
+epoch  5, iter 4201: loss: 0.0079 (0.0165) | load time: 0.02 | back time: 0.79
+epoch  5, iter 4301: loss: 0.0252 (0.0165) | load time: 0.02 | back time: 0.79
+epoch  5, iter 4401: loss: 0.0052 (0.0164) | load time: 0.02 | back time: 0.78
+saving current epoch model ...
+Training Finished.

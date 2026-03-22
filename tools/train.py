@@ -5,7 +5,7 @@ import argparse
 import numpy as np
 
 import torch
-torch.cuda.set_device(1)  # 指定使用 GPU 1
+torch.cuda.set_device(0)  # 指定使用 GPU 1
 import torch.nn as nn
 import torch.optim as optim
 from torch.optim.lr_scheduler import StepLR
